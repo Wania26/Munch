@@ -1,0 +1,38 @@
+@font-face {
+  font-family: 'MunchFont';
+  src: url('./GirottMunch-BoldBackslant.ttf') format('truetype');
+}
+body {
+  background-color: #0f2335;
+  text-align: center;
+}
+
+
+  
+  .button1 {
+    font-family: 'MunchFont';
+    background: linear-gradient(#eba398, #d27d6c);
+    color: white;
+    font-size: 8vw;
+    height: 9vh;
+    width: 80vw;
+    border-radius: 110px;
+    margin-top: 10vh;
+    box-shadow: none !important;
+  }
+
+  .button2{
+    font-family: 'MunchFont';
+    background: linear-gradient(#9b8250, #7a6a4f);
+    color: white;
+    font-size: 8vw;
+    height: 9vh;
+    width: 80vw;
+    border-radius: 110px;
+    box-shadow: none !important;
+    margin: 4vh;
+  }
+
+.btnContainer{
+  margin-top: 25vh;
+}

@@ -1,0 +1,19 @@
+{
+  "Version": 1,
+  "Hash": "MTJLr7AjXT3Y7mwYBtDM/wb0I4XJkUgIqcoc308b7AM=",
+  "Source": "munchApi",
+  "BasePath": "_content/munchApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "munchApi\\wwwroot",
+      "Source": "munchApi",
+      "ContentRoot": "C:\\Users\\Khamzat Akaev'\\Desktop\\Match-the-Munch\\munchApi\\wwwroot\\",
+      "BasePath": "_content/munchApi",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": []
+}
